@@ -1,0 +1,111 @@
+::vowel:: = a|e|i|o|u|y
+::consonant:: = b|c|d|f|g|h|j|k|l|m|n|p|q|r|s|t|v|w|x|z|th|sh|ch|ph
+
+% Common irregular words
+a -> ə / # _ #
+the -> ðə / # _ #
+to -> tů / # _ #
+do -> dů / # _ #
+you -> yů / # _ #
+of -> əv / # _ #
+was -> wəz / # _ #
+is -> ɪz / # _ #
+are -> ɑr / # _ #
+have -> hæv / # _ #
+one -> wʌn / # _ #
+two -> tů / # _ #
+who -> hů / # _ #
+said -> sɛd / # _ #
+could -> kʊd / # _ #
+would -> wʊd / # _ #
+should -> ʃʊd / # _ #
+this -> ðɪs / # _ #
+that -> ðæt / # _ #
+then -> ðɛn / # _ #
+them -> ðɛm / # _ #
+they -> ðā / # _ #
+with -> wɪð / # _ #
+he -> hē / # _ #
+she -> ʃē / # _ #
+we -> wē / # _ #
+me -> mē / # _ #
+be -> bē / # _ #
+no -> nō / # _ #
+go -> gō / # _ #
+so -> sō / # _ #
+i -> ī / # _ #
+love -> lʌv / # _ #
+give -> ɡɪv / # _ #
+come -> kʌm / # _ #
+some -> sʌm / # _ #
+now -> nȁ / # _ #
+how -> hȁ / # _ #
+cow -> kȁ / # _ #
+wow -> wȁ / # _ #
+
+% Suffixes
+tion -> ʃən
+sion -> ʒən
+
+% Silent letters
+sch -> sk / # _
+k -> 0 / # _ n
+w -> 0 / # _ r
+igh -> ī
+gh -> 0 / (::vowel::) _
+dge -> j / _ #
+
+% Soft c and g
+c -> s / _ (e|i|y)
+g -> j / _ e#
+g -> j / (#|[^n]) _ (en|in|y)
+
+% Vowel digraphs
+ie -> ī / _ #
+ue -> ů / _ #
+ey -> ē / _ #
+ow -> ō / _ #
+ew -> ů
+aw -> ɔː
+au -> ɔː
+oi -> ɔɪ
+oy -> ɔɪ
+ou -> ȁ
+ow -> ȁ
+ee -> ē
+ea -> ē
+oo -> ů
+oa -> ō
+ai -> ā
+ay -> ā
+ei -> ā
+ie -> ē
+
+% Magic e (vowel + consonant + final e)
+u -> ů / (r|l) _ (::consonant::)e#
+a -> ā / _ (::consonant::)e#
+e -> ē / _ (::consonant::)e#
+i -> ī / _ (::consonant::)e#
+o -> ō / _ (::consonant::)e#
+u -> ū / _ (::consonant::)e#
+y -> ī / _ (::consonant::)e#
+
+% Final o
+o -> ō / (::consonant::) _ #
+
+% Letter y as a vowel
+y -> ī / #(::consonant::)(::consonant::)? _ #
+y -> ĩ / (::consonant::) _ #
+y -> ɪ / (::consonant::) _ (::consonant::)
+
+% Vowel + r
+er -> ər / _ #
+er -> ɜr
+ir -> ɜr
+ur -> ɜr
+ar -> ɑr
+or -> ɔr
+
+% Final e
+le -> əl / (::consonant::) _ #
+e -> 0 / (::consonant::) _ #
